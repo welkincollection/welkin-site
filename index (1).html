@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welkin Collections | Ultra Luxury Rugs</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#" class="logo">WELKIN</a>
+    <nav class="nav">
+      <a href="#collections" class="active">Collections</a>
+      <a href="#custom-studio">Bespoke Studio</a>
+      <a href="#craft">Our Craft</a>
+      <a href="#story">Heritage</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-pattern"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal visible">
+      <span class="hero-badge">The Art of Weaving</span>
+      <h1 class="hero-title">Timeless Luxury for Refined Spaces</h1>
+      <p class="hero-subtitle">Discover handcrafted rugs blending heritage techniques with contemporary design. Elevate your interiors with masterpieces woven to perfection.</p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        <a href="#custom-studio" class="btn btn-outline">Create Bespoke Rug</a>
+      </div>
+    </div>
+    <a href="#collections" class="hero-scroll">Scroll</a>
+  </section>
+
+  <!-- CATEGORY NAV -->
+  <nav class="category-nav">
+    <a href="#hand-knotted" class="active">Hand Knotted</a>
+    <a href="#hand-tufted">Hand Tufted</a>
+    <a href="#contemporary">Contemporary</a>
+    <a href="#flatweave">Flatweave</a>
+    <a href="#silk">Silk Elegance</a>
+    <a href="#traditional">Traditional</a>
+    <a href="#outdoor">Outdoor</a>
+  </nav>
+
+  <!-- HAND KNOTTED SECTION -->
+  <section class="section" id="hand-knotted">
+    <div class="section-header reveal">
+      <span class="section-badge">Masterpiece Collection</span>
+      <h2 class="section-title">Hand Knotted Rugs</h2>
+      <p class="section-subtitle">Woven by master artisans, these rugs take months to complete, offering unparalleled durability and intricate detailing.</p>
+    </div>
+    <div class="product-grid reveal">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="product-card-image">
+          <span class="product-card-badge">Bestseller</span>
+          <img src="images/rug-hand-knotted-1.svg" alt="Persian Dream">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Persian Dream', '$4,200')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Persian Dream</h3>
+          <p class="product-card-meta">Wool & Silk Blend • 8x10 ft</p>
+          <div class="product-card-price">$4,200 <span>USD</span></div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-hand-knotted-2.svg" alt="Royal Medallion">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Royal Medallion', '$5,100')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Royal Medallion</h3>
+          <p class="product-card-meta">Pure New Zealand Wool • 9x12 ft</p>
+          <div class="product-card-price">$5,100 <span>USD</span></div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="product-card-image">
+          <span class="product-card-badge">New Arrival</span>
+          <img src="images/rug-hand-knotted-3.svg" alt="Heritage Bloom">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Heritage Bloom', '$3,800')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Heritage Bloom</h3>
+          <p class="product-card-meta">Wool • 6x9 ft</p>
+          <div class="product-card-price">$3,800 <span>USD</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEMPORARY SECTION -->
+  <section class="section section-alt" id="contemporary">
+    <div class="section-header reveal">
+      <span class="section-badge">Modern Aesthetics</span>
+      <h2 class="section-title">Contemporary Designs</h2>
+      <p class="section-subtitle">Abstract patterns and bold geometry crafted for the modern, avant-garde home.</p>
+    </div>
+    <div class="product-grid reveal">
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-contemporary-1.svg" alt="Abstract Flow">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Abstract Flow', '$2,400')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Abstract Flow</h3>
+          <p class="product-card-meta">Hand Tufted Wool • 8x10 ft</p>
+          <div class="product-card-price">$2,400 <span>USD</span></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-contemporary-2.svg" alt="Urban Geometric">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Urban Geometric', '$2,800')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Urban Geometric</h3>
+          <p class="product-card-meta">Wool & Viscose • 8x10 ft</p>
+          <div class="product-card-price">$2,800 <span>USD</span></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-image">
+          <span class="product-card-badge">Limited Edition</span>
+          <img src="images/rug-contemporary-3.svg" alt="Minimalist Fade">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Minimalist Fade', '$3,100')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Minimalist Fade</h3>
+          <p class="product-card-meta">Hand Knotted Wool • 9x12 ft</p>
+          <div class="product-card-price">$3,100 <span>USD</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SILK & FLATWEAVE -->
+  <section class="section" id="silk">
+    <div class="section-header reveal">
+      <span class="section-badge">Ultimate Luxury</span>
+      <h2 class="section-title">Silk & Flatweave Elegance</h2>
+      <p class="section-subtitle">Experience the luminous sheen of pure silk and the versatile charm of flatweave dhurries.</p>
+    </div>
+    <div class="product-grid reveal">
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-silk-1.svg" alt="Golden Luster">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Golden Luster', '$6,500')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Golden Luster</h3>
+          <p class="product-card-meta">100% Pure Silk • 8x10 ft</p>
+          <div class="product-card-price">$6,500 <span>USD</span></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-flatweave-1.svg" alt="Nomadic Journey">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Nomadic Journey', '$1,200')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Nomadic Journey</h3>
+          <p class="product-card-meta">Cotton & Wool Flatweave • 6x9 ft</p>
+          <div class="product-card-price">$1,200 <span>USD</span></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-image">
+          <img src="images/rug-silk-2.svg" alt="Midnight Silk">
+          <div class="product-card-actions">
+            <button class="btn btn-primary" onclick="window.openBuyModal('Midnight Silk', '$5,800')">Buy Now</button>
+            <button class="btn btn-dark" onclick="window.location.href='#custom-studio'">Customize</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <h3 class="product-card-name">Midnight Silk</h3>
+          <p class="product-card-meta">Pure Silk • 6x9 ft</p>
+          <div class="product-card-price">$5,800 <span>USD</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM STUDIO SECTION -->
+  <section class="section section-dark" id="custom-studio">
+    <div class="section-header reveal">
+      <span class="section-badge">Bespoke Creations</span>
+      <h2 class="section-title">The Customization Studio</h2>
+      <p class="section-subtitle">Your vision, our craftsmanship. Modify an existing design or upload your own artwork to create a truly unique masterpiece.</p>
+    </div>
+
+    <div class="studio-container reveal">
+      <div class="studio-tabs">
+        <button class="studio-tab active" data-tab="tab-upload">Upload Design</button>
+        <button class="studio-tab" data-tab="tab-specs">Select Specs</button>
+        <button class="studio-tab" data-tab="tab-contact">Consultation</button>
+      </div>
+
+      <!-- Tab: Upload -->
+      <div class="studio-panel active" id="tab-upload">
+        <h3 style="font-family:'Playfair Display'; font-size: 24px; margin-bottom: 20px; color: var(--text);">Bring Your Vision to Life</h3>
+        <p style="color: var(--text-muted); margin-bottom: 30px;">Upload a sketch, an image, or a mood board. Our designers will translate it into a magnificent rug.</p>
+        
+        <form id="uploadDesignForm">
+          <div class="upload-zone" id="uploadZone">
+            <div class="upload-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            </div>
+            <h4 class="upload-title" style="color:var(--text)">Drag & drop your design</h4>
+            <p class="upload-text">or click to browse from your device</p>
+            <p class="upload-formats">Supported formats: JPG, PNG, SVG (Max 10MB)</p>
+            <input type="file" id="uploadInput" style="display: none;" accept="image/*">
+          </div>
+
+          <div class="upload-preview" id="uploadPreview">
+            <img id="uploadPreviewImg" src="" alt="Design Preview">
+            <div class="upload-preview-name" id="uploadPreviewName">filename.jpg</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top: 30px; width: 100%; justify-content: center;">Submit Design for Review</button>
+        </form>
+      </div>
+
+      <!-- Tab: Specs -->
+      <div class="studio-panel" id="tab-specs">
+        <form id="customForm">
+          <div class="option-group">
+            <span class="option-label" style="color:var(--text)">1. Select Size (ft)</span>
+            <div class="size-options">
+              <button type="button" class="size-option">4 x 6</button>
+              <button type="button" class="size-option">5 x 8</button>
+              <button type="button" class="size-option">6 x 9</button>
+              <button type="button" class="size-option selected">8 x 10</button>
+              <button type="button" class="size-option">9 x 12</button>
+              <button type="button" class="size-option">10 x 14</button>
+              <button type="button" class="size-option">Custom</button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <span class="option-label" style="color:var(--text)">2. Select Material</span>
+            <div class="material-options">
+              <button type="button" class="material-option selected">
+                <strong style="color:var(--text)">New Zealand Wool</strong>
+                <span>Durable & plush</span>
+              </button>
+              <button type="button" class="material-option">
+                <strong style="color:var(--text)">Pure Silk</strong>
+                <span>Luxurious sheen</span>
+              </button>
+              <button type="button" class="material-option">
+                <strong style="color:var(--text)">Wool & Silk Blend</strong>
+                <span>Best of both</span>
+              </button>
+              <button type="button" class="material-option">
+                <strong style="color:var(--text)">Viscose/Bamboo</strong>
+                <span>Eco-friendly luster</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <span class="option-label" style="color:var(--text)">3. Primary Color Palette</span>
+            <div class="color-options">
+              <button type="button" class="color-swatch" style="background: #f5f5dc;"></button>
+              <button type="button" class="color-swatch selected" style="background: #c6a87a;"></button>
+              <button type="button" class="color-swatch" style="background: #7a8b99;"></button>
+              <button type="button" class="color-swatch" style="background: #5c4033;"></button>
+              <button type="button" class="color-swatch" style="background: #800020;"></button>
+              <button type="button" class="color-swatch" style="background: #111111;"></button>
+              <button type="button" class="color-swatch" style="background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff); border: 1px solid #ddd;"></button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Save Specifications & Continue</button>
+        </form>
+      </div>
+
+      <!-- Tab: Contact -->
+      <div class="studio-panel" id="tab-contact">
+        <h3 style="font-family:'Playfair Display'; font-size: 24px; margin-bottom: 20px; color: var(--text);">Speak to our Design Experts</h3>
+        <p style="color: var(--text-muted); margin-bottom: 30px;">Leave your details and our bespoke rug consultants will reach out to discuss your requirements in detail.</p>
+        
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter your email">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="Enter your phone number">
+        </div>
+        <div class="form-group">
+          <label>Project Details (Optional)</label>
+          <textarea placeholder="Tell us about the space and design you have in mind..."></textarea>
+        </div>
+        
+        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="showToast('Consultation requested. We will contact you soon!')">Request Consultation</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPLIT SECTION / CRAFTSMANSHIP -->
+  <section class="split-section" id="craft">
+    <div class="split-image reveal">
+      <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115" alt="Artisan weaving a rug">
+    </div>
+    <div class="split-content reveal">
+      <span class="section-badge">Heritage & Skill</span>
+      <h2 class="section-title">The Art of Handcrafting</h2>
+      <p class="section-subtitle">Every knot, every tuft, and every weave is a testament to generations of skill. We preserve ancient traditions while catering to modern sensibilities.</p>
+      
+      <ul class="feature-list">
+        <li>Ethically sourced natural yarns</li>
+        <li>Environmentally friendly azo-free dyes</li>
+        <li>Empowering local artisan communities</li>
+        <li>Rigorous quality control at every stage</li>
+      </ul>
+      
+      <a href="#custom-studio" class="btn btn-outline" style="color:var(--text); border-color:var(--text); align-self: flex-start;">Discover the Process</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-content reveal">
+      <h2 class="section-title">Elevate Your Space</h2>
+      <p class="section-subtitle">Connect with our design advisors to find the perfect rug for your home or project.</p>
+      <a href="https://wa.me/919455331133?text=Hi%20I%20want%20to%20explore%20your%20rug%20collection" class="btn btn-primary">Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">WELKIN</a>
+        <p>Ultra-luxury handmade rugs crafted for the world's most beautiful spaces. Combining heritage artistry with contemporary design.</p>
+      </div>
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#hand-knotted">Hand Knotted</a></li>
+          <li><a href="#hand-tufted">Hand Tufted</a></li>
+          <li><a href="#contemporary">Contemporary</a></li>
+          <li><a href="#silk">Silk</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#craft">Craftsmanship</a></li>
+          <li><a href="#custom-studio">Bespoke Studio</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📞 +91 9455331133</li>
+          <li>📧 info@welkincollections.com</li>
+          <li>📍 New Delhi, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Welkin Collections. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/welkincollections">Instagram</a>
+        <a href="https://www.linkedin.com/in/welkin-collections">LinkedIn</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS & TOAST -->
+  <div class="modal-overlay" id="buyModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 style="font-family:'Playfair Display';">Purchase Inquiry</h3>
+        <button class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-bottom: 20px; color: var(--text-muted);">You are inquiring about: <strong id="modalProductName" style="color:var(--text);">Product Name</strong> (<span id="modalProductPrice">Price</span>)</p>
+        <form id="enquiryForm">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" name="name" required placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="Your email address">
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" name="phone" placeholder="Your phone number">
+          </div>
+          <div class="form-group">
+            <label>Message / Special Requests</label>
+            <textarea name="message" placeholder="Any specific requirements regarding size, delivery, etc."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <span class="toast-message">Message goes here</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
